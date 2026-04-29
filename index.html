@@ -12,7 +12,7 @@
     <nav class="navbar">
         <div class="container nav-inner">
             <div class="brand">
-                <span class="brand-name">Put Your Full Name Here</span>
+                <span class="brand-name">Mohamed salman MALLEM GHZIRI</span>
                 <span class="brand-role">Full-Stack Developer</span>
             </div>
             <div class="nav-links">
@@ -36,16 +36,8 @@
                     <a href="#contact" class="btn btn-outline">Contact Me</a>
                 </div>
             </div>
-            <aside class="hero-panel">
-                <div class="panel-card">
-                    <h2>Professional Snapshot</h2>
-                    <ul>
-                        <li><strong>Location:</strong> Tangier, Morocco</li>
-                        <li><strong>Backend:</strong> PHP OOP, MySQL, PDO</li>
-                        <li><strong>Frontend:</strong> HTML5, CSS3, JavaScript</li>
-                        <li><strong>Tools:</strong> Git, GitHub, VS Code, XAMPP</li>
-                    </ul>
-                </div>
+            <aside class="hero-image-container">
+                <img src="photos/WhatsApp Image 2026-04-29 at 10.52.14 AM (1).jpeg" alt="Mohamed salman MALLEM GHZIRI" class="hero-image">
             </aside>
         </div>
     </section>
@@ -116,44 +108,104 @@
                     <h2>About Me</h2>
                     <p>I am a precision-oriented developer who values focus, discipline, and thoughtful execution.</p>
                 </div>
-                <p>My approach to development is shaped by the same focus I bring to Free Fire gameplay, the teamwork I appreciate in football, and the energy of Moroccan and German rap. I build reliable systems with a strong emphasis on security, performance, and user experience.</p>
-                <div class="about-stats">
-                    <div>
-                        <span>Focus</span>
-                        <strong>Competitive</strong>
+                <p>I am a passionate developer driven by a strong desire to build digital products and create online income streams. While I have experimented with various online ventures—and to be completely honest, haven't made a single dirham yet—this journey has only fueled my motivation. I am currently focused on building reliable web systems, improving my skills every day, and creating real value.</p>
+                <div class="personal-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <span>Location</span>
+                            <strong>Tangier, Morocco</strong>
+                        </div>
                     </div>
-                    <div>
-                        <span>Mindset</span>
-                        <strong>Precision-driven</strong>
+                    <div class="info-item">
+                        <i class="fas fa-calendar-alt"></i>
+                        <div>
+                            <span>Age</span>
+                            <strong><span id="auto-age">20</span> Years</strong>
+                        </div>
                     </div>
-                    <div>
-                        <span>Inspiration</span>
-                        <strong>Football + Rap</strong>
+                    <div class="info-item">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <span>Phone</span>
+                            <strong>+212 719 78 05 22</strong>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <span>Email</span>
+                            <strong>tangersalma14@gmail.com</strong>
+                        </div>
                     </div>
                 </div>
             </div>
             <div class="about-cards">
-                <div class="info-card"><i class="fas fa-gamepad"></i><h4>Free Fire Focus</h4><p>High-intensity mindsets translate into secure code and deliberate problem solving.</p></div>
-                <div class="info-card"><i class="fas fa-futbol"></i><h4>Football Teamwork</h4><p>Collaboration and strategy are essential for every stage of development.</p></div>
-                <div class="info-card"><i class="fas fa-headphones"></i><h4>Rap Rhythms</h4><p>Creative energy from music helps keep code sharp and projects inspired.</p></div>
+                <div class="info-card"><i class="fas fa-laptop-code"></i><h4>Digital Entrepreneurship</h4><p>Focusing on creating online income streams through web development and scalable digital products.</p></div>
+                <div class="info-card"><i class="fas fa-server"></i><h4>Modern Web Systems</h4><p>Building secure and reliable applications that solve real-world problems and generate value.</p></div>
+                <div class="info-card"><i class="fas fa-chart-line"></i><h4>Continuous Growth</h4><p>Adapting to the latest technologies to stay ahead in the competitive online landscape.</p></div>
             </div>
         </div>
     </section>
 
-    <footer id="contact" class="footer">
-        <div class="container footer-grid">
-            <div>
-                <h2>Let's build something secure and elegant.</h2>
-                <p>Reach out for freelance work, consulting, or development collaboration.</p>
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Contact Me</h2>
+                <p>Let's build something secure and elegant. Reach out for freelance work, consulting, or development collaboration.</p>
             </div>
-            <div class="footer-actions">
-                <a href="mailto:tangersalma14@gmail.com" class="btn btn-primary">tangersalma14@gmail.com</a>
-                <div class="social-icons">
-                    <a href="https://github.com/tangersalma14" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                </div>
+            <div class="contact-form-container">
+                <form action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+                    <input type="hidden" name="access_key" value="aca30324-4dbe-480d-bd32-11cb418fb742">
+                    
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required placeholder="Your Name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required placeholder="Your Email">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" required placeholder="Your Message" rows="5"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-submit">Submit Form</button>
+                </form>
             </div>
         </div>
-        <p class="footer-note">© 2026 Put Your Full Name Here · Tangier, Morocco</p>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="social-icons">
+                <a href="https://github.com/tangersalma14" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:tangersalma14@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+        <p class="footer-note">© 2026 Mohamed salman MALLEM GHZIRI · Tangier, Morocco</p>
     </footer>
+
+    <script>
+        // Calculate age automatically based on birth date (May 2005)
+        function calculateAge() {
+            const birthYear = 2005;
+            const birthMonth = 4; // May (0-indexed, so 4 is May)
+            const today = new Date();
+            let age = today.getFullYear() - birthYear;
+            
+            if (today.getMonth() < birthMonth) {
+                age--;
+            }
+            
+            document.getElementById('auto-age').textContent = age;
+        }
+        
+        // Run calculation when page loads
+        calculateAge();
+    </script>
 </body>
 </html>
